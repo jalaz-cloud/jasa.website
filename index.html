@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jalaz Ahmad Khoidir| Jasa Pembuatan Website Profesional</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Segoe UI', system-ui, sans-serif;
+            line-height: 1.7;
+            scroll-behavior: smooth;
+        }
+        .hero {
+            background: linear-gradient(rgba(13, 110, 253, 0.85), rgba(13, 110, 253, 0.85)), 
+                        url('gambar-1.jpeg/random/2000x1200/?modern-website') no-repeat center center/cover;
+            height: 100vh;
+            min-height: 650px;
+            color: white;
+            display: flex;
+            align-items: center;
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+        }
+        .section-title:after {
+            content: '';
+            position: absolute;
+            width: 70px;
+            height: 4px;
+            background: #0d6efd;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+        .card {
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+            border: none;
+        }
+        .card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 45px rgba(0, 0, 0, 0.12) !important;
+        }
+        .testimonial-card {
+            border-left: 6px solid #0d6efd;
+        }
+        .floating-btn {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 1050;
+            padding: 16px 30px;
+            background: linear-gradient(135deg, #25D366, #20ba5a);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.45);
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            font-size: 1.05rem;
+        }
+        .floating-btn:hover {
+            transform: scale(1.12) translateY(-5px);
+        }
+        .modal-content {
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.25);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">Jalaz Ahmad Khoidir</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portofolio">Portofolio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimoni">Testimoni</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section id="home" class="hero text-center">
+        <div class="container" data-aos="fade-up">
+            <h1 class="display-2 fw-bold mb-4">
+                Bisnis Anda Hebat,<br>
+                Saatnya Website Anda <span class="text-warning">Juga Hebat</span>
+            </h1>
+            <p class="lead fs-4 mb-5" style="max-width: 820px; margin: 0 auto;">
+                Saya ciptakan website modern, cepat, dan efektif yang siap menarik pelanggan serta meningkatkan penjualan bisnis Anda.
+            </p>
+            <button onclick="showContactModal()" class="btn btn-primary btn-lg px-5 py-3 fw-bold fs-5">
+                Konsultasi Gratis Sekarang
+            </button>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section id="layanan" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title fw-bold display-5">Layanan Jasa Website</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 text-center p-5">
+                        <i class="fas fa-building fa-4x text-primary mb-4"></i>
+                        <h4 class="fw-bold">Company Profile</h4>
+                        <p class="text-muted">Website resmi yang elegan dan profesional untuk membangun kepercayaan pelanggan.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 text-center p-5">
+                        <i class="fas fa-shopping-cart fa-4x text-success mb-4"></i>
+                        <h4 class="fw-bold">Toko Online</h4>
+                        <p class="text-muted">E-commerce lengkap dengan sistem pembayaran yang mudah dan menarik.</p>
+                    </div>
+                </div>
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 text-center p-5">
+                        <i class="fas fa-rocket fa-4x text-info mb-4"></i>
+                        <h4 class="fw-bold">Landing Page</h4>
+                        <p class="text-muted">Halaman penjualan yang dirancang untuk meningkatkan konversi secara maksimal.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portofolio -->
+    <section id="portofolio" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title fw-bold display-5">Portofolio</h2>
+                <p class="lead text-muted">Beberapa hasil kerja yang telah membantu bisnis klien saya berkembang</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="card h-100">
+                        <img src="gambar-1.jpg" class="card-img-top" alt="Company Profile">
+                        <div class="card-body">
+                            <h5>PT Maju Sejahtera</h5>
+                            <p class="text-muted small">Company Profile + Blog</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="card h-100">
+                        <img src="gambar-2.jpg" class="card-img-top" alt="Toko Fashion">
+                        <div class="card-body">
+                            <h5>Fashionista Store</h5>
+                            <p class="text-muted small">Toko Online Lengkap</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="card h-100">
+                        <img src="gambar-3.jpg" class="card-img-top" alt="Restoran">
+                        <div class="card-body">
+                            <h5>Warung Makan Sederhana</h5>
+                            <p class="text-muted small">Website + Menu Online</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="card h-100">
+                        <img src="gambar-4.jpg" class="card-img-top" alt="Fotografer">
+                        <div class="card-body">
+                            <h5>Studio Foto Kreatif</h5>
+                            <p class="text-muted small">Portfolio + Booking System</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONI (Diperbanyak) -->
+    <section id="testimoni" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title fw-bold display-5">Apa Kata Klien Saya</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100 testimonial-card p-4 shadow-sm">
+                        <p class="fst-italic">"Website yang dibuat sangat cepat loading dan cantik. Dalam 1 bulan penjualan saya naik hampir 3 kali lipat. Sangat puas!"</p>
+                        <div class="d-flex align-items-center mt-auto pt-3">
+                            <img src="https://source.unsplash.com/random/70x70/?woman" class="rounded-circle me-3" alt="">
+                            <div>
+                                <h6 class="mb-0">Rina Wijaya</h6>
+                                <small class="text-muted">Pemilik Fashionista Store</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100 testimonial-card p-4 shadow-sm">
+                        <p class="fst-italic">"Desainnya profesional sekali. Banyak klien baru yang datang karena website kami sekarang terlihat kredibel. Terima kasih!"</p>
+                        <div class="d-flex align-items-center mt-auto pt-3">
+                            <img src="https://source.unsplash.com/random/70x70/?man" class="rounded-circle me-3" alt="">
+                            <div>
+                                <h6 class="mb-0">Budi Santoso</h6>
+                                <small class="text-muted">Direktur PT Maju Sejahtera</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100 testimonial-card p-4 shadow-sm">
+                        <p class="fst-italic">"Proses pembuatannya cepat dan mudah dipahami. Sekarang pelanggan bisa pesan makanan langsung dari website. Mantap!"</p>
+                        <div class="d-flex align-items-center mt-auto pt-3">
+                            <img src="https://source.unsplash.com/random/70x70/?chef" class="rounded-circle me-3" alt="">
+                            <div>
+                                <h6 class="mb-0">Andi Pratama</h6>
+                                <small class="text-muted">Pemilik Warung Makan Sederhana</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card h-100 testimonial-card p-4 shadow-sm">
+                        <p class="fst-italic">"Website portfolio saya sekarang jauh lebih menarik. Sudah banyak klien yang booking sesi foto lewat website ini. Recommended!"</p>
+                        <div class="d-flex align-items-center mt-auto pt-3">
+                            <img src="https://source.unsplash.com/random/70x70/?photographer" class="rounded-circle me-3" alt="">
+                            <div>
+                                <h6 class="mb-0">Sinta Dewi</h6>
+                                <small class="text-muted">Fotografer Profesional</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <button onclick="showContactModal()" class="floating-btn">
+        <i class="fab fa-whatsapp fa-2x"></i>
+        <span>Konsultasi Gratis</span>
+    </button>
+
+    <!-- Popup Modal Kontak -->
+    <div class="modal fade" id="contactModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header py-4">
+                    <h5 class="modal-title fw-bold fs-3">Mari Wujudkan Website Impian Bisnis Anda</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body p-5">
+                    <form id="contactForm" onsubmit="sendToWhatsApp(event)">
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <label class="form-label fw-medium">Nama Anda</label>
+                                <input type="text" class="form-control" id="nama" placeholder="Nama Anda" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label fw-medium">Nomor WhatsApp</label>
+                                <input type="tel" class="form-control" id="whatsapp" placeholder="628XXXXXXXXX" required>
+                            </div>
+                            <div class="col-12">
+                                <label class="form-label fw-medium">Ceritakan Kebutuhan Website Anda</label>
+                                <textarea class="form-control" id="pesan" rows="5" placeholder="Contoh: Saya butuh website toko online untuk menjual pakaian..." required></textarea>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-success btn-lg w-100 mt-4">
+                            <i class="fab fa-whatsapp"></i> Kirim Pesan via WhatsApp
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5 text-center">
+        <div class="container">
+            <p class="mb-1">&copy; 2026 Jalaz Ahmad Khoidir- Jasa Pembuatan Website Profesional</p>
+            <p class="small text-muted">Membantu bisnis lokal tampil lebih profesional di dunia digital</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true
+        });
+
+        function showContactModal() {
+            new bootstrap.Modal(document.getElementById('contactModal')).show();
+        }
+
+        function sendToWhatsApp(e) {
+            e.preventDefault();
+            const nama = document.getElementById('nama').value;
+            const whatsapp = document.getElementById('whatsapp').value;
+            const pesan = document.getElementById('pesan').value;
+
+            const text = `Halo! Saya *${nama}*%0AWA: ${whatsapp}%0A%0AKebutuhan:%0A${pesan}%0A%0ASaya ingin membuat website. Mohon dibantu ya! 🙏`;
+
+            const phone = "6281957233463"; // 
+            window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+            
+            bootstrap.Modal.getInstance(document.getElementById('contactModal')).hide();
+        }
+    </script>
+</body>
+</html>
